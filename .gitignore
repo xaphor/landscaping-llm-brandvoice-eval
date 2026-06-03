@@ -1,0 +1,12 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Never commit the raw client data or secrets
+*.env
+secrets*
+raw-chats/
+full-dataset.jsonl

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1080" height="1080" fill="#f5f8f4"/>
+  <rect x="0" y="0" width="1080" height="14" fill="#2e7d32"/>
+
+  <!-- Title -->
+  <text x="80" y="120" font-size="50" font-weight="700" fill="#16331f">What a fine-tuned LLM</text>
+  <text x="80" y="180" font-size="50" font-weight="700" fill="#16331f">actually costs to run</text>
+  <text x="80" y="226" font-size="27" fill="#5a6b5e">One real day of a GPT-4.1 fine-tune on Azure AI Foundry</text>
+
+  <!-- The day total -->
+  <text x="80" y="316" font-size="26" fill="#5a6b5e">Total spend, one day</text>
+  <text x="80" y="372" font-size="64" font-weight="700" fill="#2e7d32">€55.07</text>
+
+  <!-- Stacked bar -->
+  <g>
+    <rect x="80" y="410" width="920" height="74" rx="6" fill="#cdd8cf"/>
+    <!-- hosting 98.91% of 920 = 910 -->
+    <rect x="80" y="410" width="910" height="74" rx="6" fill="#2e7d32"/>
+    <!-- training sliver -->
+    <rect x="990" y="410" width="8" height="74" fill="#f9a825"/>
+    <text x="100" y="455" font-size="27" font-weight="700" fill="#ffffff">Hosting  €54.47</text>
+  </g>
+
+  <!-- Legend -->
+  <g font-size="23" fill="#3d4a40">
+    <rect x="80" y="512" width="22" height="22" fill="#2e7d32"/>
+    <text x="112" y="530" font-weight="700">Hosting</text>
+    <text x="250" y="530">€54.47   (98.9%)</text>
+
+    <rect x="80" y="548" width="22" height="22" fill="#f9a825"/>
+    <text x="112" y="566" font-weight="700">Training</text>
+    <text x="250" y="566">€0.58   one-time</text>
+
+    <rect x="80" y="584" width="22" height="22" fill="#90a4ae"/>
+    <text x="112" y="602" font-weight="700">Inference</text>
+    <text x="250" y="602">a few cents   for the whole test</text>
+  </g>
+
+  <!-- Callout -->
+  <rect x="80" y="648" width="920" height="96" rx="10" fill="#e7f0e8" stroke="#2e7d32" stroke-width="2"/>
+  <text x="104" y="694" font-size="27" font-weight="700" fill="#16331f">Nearly 99% of day-one spend was just hosting:</text>
+  <text x="104" y="728" font-size="27" fill="#3d4a40">the fee to keep the model alive before it answers anything.</text>
+
+  <!-- Extrapolation stat cards -->
+  <g>
+    <rect x="80" y="772" width="290" height="150" rx="10" fill="#ffffff" stroke="#cdd8cf" stroke-width="2"/>
+    <text x="225" y="826" font-size="24" fill="#5a6b5e" text-anchor="middle">Per hour</text>
+    <text x="225" y="884" font-size="44" font-weight="700" fill="#2e7d32" text-anchor="middle">€2.27</text>
+
+    <rect x="395" y="772" width="290" height="150" rx="10" fill="#ffffff" stroke="#cdd8cf" stroke-width="2"/>
+    <text x="540" y="826" font-size="24" fill="#5a6b5e" text-anchor="middle">Per month</text>
+    <text x="540" y="884" font-size="44" font-weight="700" fill="#2e7d32" text-anchor="middle">~€1,630</text>
+
+    <rect x="710" y="772" width="290" height="150" rx="10" fill="#ffffff" stroke="#cdd8cf" stroke-width="2"/>
+    <text x="855" y="826" font-size="24" fill="#5a6b5e" text-anchor="middle">Per year</text>
+    <text x="855" y="884" font-size="44" font-weight="700" fill="#2e7d32" text-anchor="middle">~€19,900</text>
+  </g>
+  <text x="540" y="958" font-size="23" fill="#5a6b5e" text-anchor="middle">to keep one fine-tuned model deployed, at idle</text>
+
+  <!-- Compare line -->
+  <text x="540" y="1006" font-size="25" font-weight="700" fill="#16331f" text-anchor="middle">Base model + RAG + few-shot prompting = no hosting fee</text>
+
+  <!-- Footer -->
+  <rect x="0" y="1040" width="1080" height="40" fill="#16331f"/>
+  <text x="80" y="1066" font-size="20" fill="#cfe0d3">Supervised fine-tuning  ·  GPT-4.1  ·  Azure AI Foundry  ·  Easy Gardens Landscape Works case study</text>
+</svg>
